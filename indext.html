@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOTSPOT SALEM | Premium Men's Fashion | Salem, Tamil Nadu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --charcoal: #1a1a1a;
+            --beige: #f5f1e8;
+            --gold: #d4af37;
+            --red: #c41e3a;
+            --light-gray: #f8f8f8;
+            --gray: #888888;
+            --dark-gray: #333333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--black);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        
+        .logo h1 {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: var(--black);
+            line-height: 1;
+        }
+        
+        .logo span {
+            font-size: 12px;
+            color: var(--gray);
+            letter-spacing: 1.5px;
+            margin-top: 5px;
+        }
+        
+        .logo .tagline {
+            color: var(--red);
+            font-weight: 500;
+            font-size: 11px;
+            letter-spacing: 0;
+            font-style: italic;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.3s;
+            position: relative;
+        }
+        
+        nav ul li a:hover {
+            color: var(--red);
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--red);
+            bottom: -5px;
+            left: 0;
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+        }
+        
+        .rating-badge {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-right: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .rating-badge i {
+            color: var(--gold);
+            margin-right: 5px;
+        }
+        
+        .cart-icon {
+            position: relative;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--red);
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            font-size: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding-top: 120px;
+            background: linear-gradient(to right, var(--charcoal) 50%, var(--black) 50%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-container {
+            display: flex;
+            align-items: center;
+            min-height: 85vh;
+        }
+        
+        .hero-content {
+            flex: 1;
+            padding-right: 50px;
+            z-index: 2;
+        }
+        
+        .hero-content h2 {
+            font-size: 56px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--white);
+        }
+        
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: var(--beige);
+            max-width: 500px;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .btn {
+            padding: 15px 30px;
+            border-radius: 0;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            letter-spacing: 0.5px;
+        }
+        
+        .btn-primary {
+            background-color: var(--red);
+            color: var(--white);
+            border: 2px solid var(--red);
+        }
+        
+        .btn-primary:hover {
+            background-color: transparent;
+            color: var(--red);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--white);
+            color: var(--black);
+        }
+        
+        .hero-image {
+            flex: 1;
+            position: relative;
+            height: 85vh;
+            overflow: hidden;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+        
+        /* Categories Section */
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 36px;
+            display: inline-block;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 3px;
+            background-color: var(--red);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .categories {
+            padding: 80px 0;
+            background-color: var(--light-gray);
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .category-card {
+            background-color: var(--white);
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 300px;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .category-image {
+            height: 75%;
+            overflow: hidden;
+        }
+        
+        .category-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .category-card:hover .category-image img {
+            transform: scale(1.05);
+        }
+        
+        .category-info {
+            padding: 20px;
+            height: 25%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .category-info h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .category-info p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        
+        /* Collections Section */
+        .collections {
+            padding: 80px 0;
+        }
+        
+        .collections-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .tab-btn {
+            padding: 12px 25px;
+            background: none;
+            border: none;
+            font-weight: 600;
+            font-size: 15px;
+            color: var(--gray);
+            cursor: pointer;
+            position: relative;
+            transition: color 0.3s;
+        }
+        
+        .tab-btn.active {
+            color: var(--black);
+        }
+        
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            background-color: var(--red);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .collections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background-color: var(--white);
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .product-image {
+            height: 350px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: var(--red);
+            color: white;
+            padding: 5px 10px;
+            font-size: 12px;
+            font-weight: 600;
+            z-index: 2;
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .product-info h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .product-price {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .current-price {
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--black);
+        }
+        
+        .original-price {
+            text-decoration: line-through;
+            color: var(--gray);
+            font-size: 15px;
+        }
+        
+        .discount {
+            color: var(--red);
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        /* Why Choose Us Section */
+        .why-choose-us {
+            padding: 80px 0;
+            background-color: var(--charcoal);
+            color: var(--white);
+        }
+        
+        .why-choose-us .section-title h2 {
+            color: var(--white);
+        }
+        
+        .why-choose-us .section-title h2::after {
+            background-color: var(--gold);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .feature {
+            text-align: center;
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+        }
+        
+        .feature-icon i {
+            font-size: 30px;
+            color: var(--gold);
+        }
+        
+        .feature h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--white);
+        }
+        
+        .feature p {
+            color: var(--beige);
+        }
+        
+        /* Reviews Section */
+        .reviews {
+            padding: 80px 0;
+            background-color: var(--light-gray);
+        }
+        
+        .reviews-slider {
+            display: flex;
+            overflow-x: auto;
+            gap: 30px;
+            padding: 20px 0;
+            scrollbar-width: none;
+        }
+        
+        .reviews-slider::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .review-card {
+            min-width: 350px;
+            background-color: var(--white);
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-radius: 5px;
+        }
+        
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--beige);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: 700;
+            color: var(--charcoal);
+        }
+        
+        .reviewer-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .review-stars {
+            color: var(--gold);
+        }
+        
+        .review-text {
+            font-style: italic;
+            color: var(--dark-gray);
+        }
+        
+        /* Store Info Section */
+        .store-info {
+            padding: 80px 0;
+        }
+        
+        .store-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+        
+        .store-details {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .store-details h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: var(--black);
+        }
+        
+        .store-details h2::after {
+            content: '';
+            display: block;
+            width: 70px;
+            height: 3px;
+            background-color: var(--red);
+            margin-top: 10px;
+        }
+        
+        .info-item {
+            display: flex;
+            margin-bottom: 25px;
+            align-items: flex-start;
+        }
+        
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            background-color: var(--beige);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .info-icon i {
+            color: var(--red);
+        }
+        
+        .info-content h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .map-container {
+            flex: 1;
+            min-width: 300px;
+            height: 400px;
+            background-color: var(--light-gray);
+            border-radius: 5px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: var(--beige);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--charcoal);
+        }
+        
+        .map-placeholder i {
+            font-size: 60px;
+            margin-bottom: 20px;
+            color: var(--gray);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: var(--white);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background-color: var(--red);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: var(--gray);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--white);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--charcoal);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--red);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid var(--charcoal);
+            color: var(--gray);
+            font-size: 14px;
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+            z-index: 999;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Sale Banner */
+        .sale-banner {
+            background-color: var(--red);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-weight: 600;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-content {
+                padding-right: 0;
+                margin-bottom: 50px;
+            }
+            
+            .hero-content h2 {
+                font-size: 46px;
+            }
+            
+            .hero-image {
+                width: 100%;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .header-actions .rating-badge {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content h2 {
+                font-size: 36px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+            
+            .section-title h2 {
+                font-size: 28px;
+            }
+            
+            .categories-grid,
+            .collections-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .review-card {
+                min-width: 280px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .logo h1 {
+                font-size: 24px;
+            }
+            
+            .hero {
+                padding-top: 100px;
+            }
+            
+            .hero-content h2 {
+                font-size: 28px;
+            }
+            
+            .categories,
+            .collections,
+            .why-choose-us,
+            .reviews,
+            .store-info {
+                padding: 60px 0;
+            }
+        }
+        
+        /* Animation classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s, transform 0.8s;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Sale Banner -->
+    <div class="sale-banner">
+        FLAT 30% OFF ON ALL NEW ARRIVALS! USE CODE: HOTSPOT30
+    </div>
+    
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>HOTSPOT SALEM</h1>
+                <span>PREMIUM MEN'S FASHION</span>
+                <div class="tagline">"Get the Best Collections of Our Outfits"</div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#store">Store</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="rating-badge">
+                    <i class="fas fa-star"></i> 4.9 Rating | 6,650+ Happy Customers
+                </div>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">3</span>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content fade-in">
+                <h2>Upgrade Your Style. Own the Look.</h2>
+                <p>Discover premium men's fashion that combines trend-setting designs with affordability. Shop the latest collections from Salem's top-rated clothing store.</p>
+                <div class="cta-buttons">
+                    <a href="#collections" class="btn btn-primary">Shop Now</a>
+                    <a href="#categories" class="btn btn-secondary">Explore Collection</a>
+                </div>
+                <div style="margin-top: 30px; display: flex; align-items: center; gap: 20px;">
+                    <div style="font-size: 14px; color: var(--beige);">
+                        <i class="fas fa-check-circle" style="color: var(--gold); margin-right: 8px;"></i>
+                        Premium Quality
+                    </div>
+                    <div style="font-size: 14px; color: var(--beige);">
+                        <i class="fas fa-check-circle" style="color: var(--gold); margin-right: 8px;"></i>
+                        Perfect Fit Guarantee
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Fashionable male model">
+            </div>
+        </div>
+    </section>
+    
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Shop By Category</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card fade-in">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Men's Shirts">
+                    </div>
+                    <div class="category-info">
+                        <h3>Men's Shirts</h3>
+                        <p>Casual, Party & Formal</p>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="T-Shirts & Polos">
+                    </div>
+                    <div class="category-info">
+                        <h3>T-Shirts & Polos</h3>
+                        <p>Casual & Sports Wear</p>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Jeans & Trousers">
+                    </div>
+                    <div class="category-info">
+                        <h3>Jeans & Trousers</h3>
+                        <p>Denim, Casual & Formal</p>
+                    </div>
+                </div>
+                <div class="category-card fade-in">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ethnic Wear">
+                    </div>
+                    <div class="category-info">
+                        <h3>Ethnic Wear</h3>
+                        <p>Traditional & Festive Collections</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Collections Section -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Hotspot Specials</h2>
+            </div>
+            
+            <div class="collections-tabs fade-in">
+                <button class="tab-btn active" data-filter="bestsellers">Best Sellers</button>
+                <button class="tab-btn" data-filter="newarrivals">New Arrivals</button>
+                <button class="tab-btn" data-filter="specials">Hotspot Specials</button>
+                <button class="tab-btn" data-filter="seasonal">Seasonal Collections</button>
+            </div>
+            
+            <div class="collections-grid">
+                <div class="product-card fade-in" data-category="bestsellers">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Premium Casual Shirt">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Casual Shirt</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹1,299</span>
+                            <span class="original-price">₹1,899</span>
+                            <span class="discount">31% OFF</span>
+                        </div>
+                        <p>Classic fit with modern design, perfect for any occasion.</p>
+                    </div>
+                </div>
+                
+                <div class="product-card fade-in" data-category="newarrivals">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Urban Denim Jacket">
+                        <div class="product-badge">New Arrival</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Urban Denim Jacket</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹2,499</span>
+                            <span class="original-price">₹3,499</span>
+                            <span class="discount">28% OFF</span>
+                        </div>
+                        <p>Trend-setting denim jacket with premium finish.</p>
+                    </div>
+                </div>
+                
+                <div class="product-card fade-in" data-category="specials">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Formal Blazer">
+                        <div class="product-badge">Hotspot Special</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Formal Blazer</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹3,999</span>
+                            <span class="original-price">₹5,999</span>
+                            <span class="discount">33% OFF</span>
+                        </div>
+                        <p>Elegant formal wear for professional settings.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Why Choose Hotspot Salem</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Premium Quality Fabrics</h3>
+                    <p>We use only the finest materials for comfort, durability, and style that lasts.</p>
+                </div>
+                
+                <div class="feature fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h3>Perfect Fit & Best Rates</h3>
+                    <p>Tailored fits for every body type at the most competitive prices in Salem.</p>
+                </div>
+                
+                <div class="feature fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Trendy Men's Collections</h3>
+                    <p>Stay ahead of fashion trends with our curated urban and contemporary collections.</p>
+                </div>
+                
+                <div class="feature fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Trusted by 6,000+ Customers</h3>
+                    <p>Join thousands of satisfied customers who trust Hotspot Salem for their fashion needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>What Our Customers Say</h2>
+            </div>
+            
+            <div class="reviews-slider">
+                <div class="review-card fade-in">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">RK</div>
+                        <div>
+                            <div class="reviewer-name">Ramesh Kumar</div>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Good collection and good quality dress. The fitting is perfect and material is premium. Will definitely shop again!"
+                    </div>
+                </div>
+                
+                <div class="review-card fade-in">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">AK</div>
+                        <div>
+                            <div class="reviewer-name">Arun Karthik</div>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Men's collection very nice, good price. Found exactly what I was looking for. The staff was very helpful too."
+                    </div>
+                </div>
+                
+                <div class="review-card fade-in">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">VS</div>
+                        <div>
+                            <div class="reviewer-name">Vikram Singh</div>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Best shop for men with best fit and rate. Their party wear collection is amazing! Highly recommended in Salem."
+                    </div>
+                </div>
+                
+                <div class="review-card fade-in">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">PM</div>
+                        <div>
+                            <div class="reviewer-name">Praveen M.</div>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "The quality exceeds the price. I've purchased shirts and jeans, both have lasted really well. 5 stars!"
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Store Info Section -->
+    <section class="store-info" id="store">
+        <div class="container">
+            <div class="store-container">
+                <div class="store-details fade-in">
+                    <h2>Visit Our Store</h2>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Address</h3>
+                            <p>Meyyanur Main Road, Salem – 636004, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Opening Hours</h3>
+                            <p>Open Daily: 10 AM – 10 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Contact Us</h3>
+                            <p>Phone: 081110 22881</p>
+                            <p>Email: info@hotspotsalem.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Our Rating</h3>
+                            <p>⭐ 4.9 Rating from 6,650+ Happy Customers</p>
+                            <p>Salem's Top-Rated Men's Fashion Store</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container fade-in">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Our Location in Salem</h3>
+                        <p>Meyyanur Main Road, Salem – 636004</p>
+                        <p style="margin-top: 15px; font-size: 14px; color: var(--gray);">(Google Maps Integration Available)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>HOTSPOT SALEM</h3>
+                    <p style="color: var(--gray); margin-bottom: 20px; max-width: 300px;">Salem's premier destination for premium men's fashion, combining trend-setting styles with unbeatable value.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collections">New Arrivals</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#reviews">Customer Reviews</a></li>
+                        <li><a href="#store">Store Location</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Men's Shirts</a></li>
+                        <li><a href="#">T-Shirts & Polos</a></li>
+                        <li><a href="#">Jeans & Trousers</a></li>
+                        <li><a href="#">Ethnic Wear</a></li>
+                        <li><a href="#">Seasonal Collections</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Meyyanur Main Road, Salem</li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 10px;"></i> 081110 22881</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@hotspotsalem.com</li>
+                        <li><i class="fas fa-clock" style="margin-right: 10px;"></i> 10 AM - 10 PM Daily</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 HOTSPOT SALEM. All Rights Reserved. | Premium Men's Fashion Store in Salem, Tamil Nadu</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Button -->
+    <div class="whatsapp-button">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+    
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            const nav = document.querySelector('nav ul');
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+        });
+        
+        // Collection Tabs
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const productCards = document.querySelectorAll('.product-card');
+        
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Remove active class from all buttons
+                tabBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                const filter = this.getAttribute('data-filter');
+                
+                // Show/hide product cards based on filter
+                productCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Scroll animations
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = () => {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+        };
+        
+        // Initial check
+        fadeInOnScroll();
+        
+        // Check on scroll
+        window.addEventListener('scroll', fadeInOnScroll);
+        
+        // WhatsApp button click
+        document.querySelector('.whatsapp-button').addEventListener('click', function() {
+            const phoneNumber = "918111022881";
+            const message = "Hi, I'm interested in your men's fashion collections. Can you help me?";
+            const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (window.innerWidth <= 992) {
+                        document.querySelector('nav ul').style.display = 'none';
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
